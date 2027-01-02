@@ -16,5 +16,5 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'überfrierende Nässe',de,Hazard,#479515,#477515,1,0.0080723205315388
 'Frosttage',de,Hazard,#d32a3f,#d32f2f,1,0.0008710449925839
 'Spätfrost',de,Hazard,#c32a2f,#d32f2f,1,0.0006266727062764
+'Schneedeckentage',de,Hazard,#b32b3f,#d32f2f,1,0.0003021720143026172
 'Eistage',de,Hazard,#c32c4f,#d32f2f,1,9.4723620733995e-05
-'Schneedeckentage',de,Hazard,#b32b3f,#d32f2f,1,2.520016826608484e-06
